@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:keepScreenOn="true">
+
+    <!-- Hidden live WebView rendered onto an offscreen Bitmap and mirrored to both VR eyes -->
+    <WebView
+        android:id="@+id/hiddenWebView"
+        android:layout_width="960dp"
+        android:layout_height="600dp"
+        android:alpha="0.01" />
+
+    <!-- Stereoscopic Side-by-Side Mixed Reality Surface -->
+    <com.vrbox.mr.StereoMRView
+        android:id="@+id/stereoMrView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>
